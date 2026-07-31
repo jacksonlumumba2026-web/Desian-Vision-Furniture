@@ -1,6 +1,6 @@
 /* =====================================================
    Desian Vision Furniture (DVF) — Product Data
-   Updated: 31/07/2026, 15:09:14
+   Updated: 31/07/2026, 15:10:52
    ===================================================== */
 
 const PRODUCTS = [
@@ -2562,6 +2562,35 @@ const PRODUCTS = [
       "delivery": "10–21 Working Days"
     },
     "id": 89
+  },
+  {
+    "name": "3-Door Wardrobe with Mirror",
+    "cat": "storage",
+    "price": 18000,
+    "oldPrice": 0,
+    "rating": 5,
+    "reviews": 12,
+    "badge": null,
+    "imgs": [
+      "sofa-dvf-782337.jpg"
+    ],
+    "desc": "Stylish and spacious wardrobe custom-built to fit your room. Features hanging space, shelves, and optional drawers. Multiple sizes and finishes available. Premium board materials for long-lasting durability. Free delivery and installation within Nairobi.",
+    "colors": [
+      "Walnut Brown",
+      "White",
+      "Grey & White",
+      "Natural Oak",
+      "Mahogany",
+      "Matte Black"
+    ],
+    "specs": {
+      "material": "Premium MDF / Melamine Board",
+      "doors": "Sliding or Hinged (custom)",
+      "interior": "Hanging Rail + Shelves + Drawers",
+      "finish": "High Gloss or Matte",
+      "delivery": "10–21 Working Days"
+    },
+    "id": 90
   }
 ];
 
