@@ -1,6 +1,6 @@
 /* =====================================================
    Desian Vision Furniture (DVF) — Product Data
-   Updated: 31/07/2026, 15:10:52
+   Updated: 31/07/2026, 15:12:00
    ===================================================== */
 
 const PRODUCTS = [
@@ -2591,6 +2591,35 @@ const PRODUCTS = [
       "delivery": "10–21 Working Days"
     },
     "id": 90
+  },
+  {
+    "name": "Walk-In Wardrobe Unit",
+    "cat": "storage",
+    "price": 18000,
+    "oldPrice": 0,
+    "rating": 5,
+    "reviews": 12,
+    "badge": null,
+    "imgs": [
+      "sofa-dvf-893810.jpg"
+    ],
+    "desc": "Custom wardrobe crafted to your exact dimensions. Choose sliding or hinged doors, internal layout (hanging rail, shelves, drawers), and your preferred finish. We measure, build, and install at no extra cost within Nairobi.",
+    "colors": [
+      "Walnut Brown",
+      "White",
+      "Grey & White",
+      "Natural Oak",
+      "Mahogany",
+      "Matte Black"
+    ],
+    "specs": {
+      "material": "Premium MDF / Melamine Board",
+      "doors": "Sliding or Hinged (custom)",
+      "interior": "Hanging Rail + Shelves + Drawers",
+      "finish": "High Gloss or Matte",
+      "delivery": "10–21 Working Days"
+    },
+    "id": 91
   }
 ];
 
