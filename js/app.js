@@ -35,6 +35,9 @@ function trackLead(method, value, extra) {
     value: v,
     currency: 'KES'
   });
+  if (typeof fbq === 'function') {
+    fbq('track', 'Lead', { value: v, currency: 'KES', content_name: (extra && extra.item_name) || method });
+  }
 }
 
 // Resolve image src: checks localStorage for admin-uploaded base64 image first
